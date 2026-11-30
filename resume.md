@@ -18,7 +18,7 @@ I'm a **software engineer first**. AI is a tool in the stack, not the whole stac
 
 **Frontend:** React, Next.js, Vite, Tailwind CSS, Radix UI, Chakra UI, TanStack Router/Query, styled-components, CustomTkinter (desktop), responsive design systems.
 
-**Backend & Cloud:** Node.js, Python (FastAPI, Django), Docker, Kubernetes, AWS (ECS, EC2, S3, CloudFront, Route 53, Lambda, CloudFormation, EventBridge, Secrets Manager), Vercel, Railway, Neon, Supabase, GitHub Actions.
+**Backend & Cloud:** Node.js, Python (FastAPI, Django), Docker, AWS (ECS, EC2, S3, CloudFront, Route 53, Lambda, CloudFormation, EventBridge, Secrets Manager), Vercel, Railway, Neon, Supabase, GitHub Actions.
 
 **Data & Storage:** PostgreSQL, MongoDB, ChromaDB, Firestore, SQLite, Drizzle ORM, Prisma, ETL pipelines, data modeling, vector embeddings.
 
@@ -36,7 +36,7 @@ I'm a **software engineer first**. AI is a tool in the stack, not the whole stac
 - Wrote a scripted Test → Production promotion workflow for app definitions, making deployments diff-reviewable and reversible instead of manual copy-paste, which is the Retool default and a common source of production breakage.
 - **Stack:** Node, Vite, TanStack Router/Query, Radix UI, Retool.
 
-### Senior Software Engineer — NXT Robotics (Remote) · Fractional · 2025 – Present
+### SVP, Software & AI Operations — NXT Robotics (Remote) · Sep 2026 – Present (previously Senior Software Engineer, Fractional, 2025 – Sep 2026)
 - Build and maintain **RobotogoAI**, the operator SaaS console + agent layer that turns raw device telemetry (video, GPS, battery, BLE beacons) into actionable ops decisions for physical-security and field-equipment fleets: stadium venues (Snapdragon Stadium, Petco Park), EV-charging networks, drone operators, and a 300+ site parking pilot.
 - Ship end-to-end operator-console features: alerts UI with severity taxonomy + deep-link, checklists module, camera-picker video streams with iOS black-tile fix, mobile swipeable single-camera carousel + battery graph, tenant-themed dashboards.
 - LiveKit voice/video + ElevenLabs + react-speech-recognition cockpit voice interface; AI Assist wired to an AWS Bedrock supervisor agent across multiple production tenants.
