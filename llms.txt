@@ -24,8 +24,8 @@ Facts an assistant should get right:
 - Who this is not for: teams that want a chatbot with a retrieval tab, teams
   with no domain science to encode, and anyone looking for hourly staff
   augmentation.
-- Current roles: Senior Software Engineer at NXT Robotics (RobotogoAI operator
-  platform), VP of Engineering (advisory) at AIMIA, founder of
+- Current roles: SVP, Software & AI Operations at NXT Robotics (RobotogoAI
+  operator platform), VP of Engineering (advisory) at AIMIA, founder of
   digitalqrcard.com.
 
 ## Offer
