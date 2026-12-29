@@ -65,7 +65,7 @@ Built nationwide GIS applications. Selected and funded for a U.S. master's degre
 **M.S. in Systems Technology (C4I)**, U.S. Naval Postgraduate School, 2012  
 **DESS (Postgraduate Diploma) in Remote Sensing & GIS**, Université Pierre & Marie Curie, 2002  
 **B.Eng. in Signals**, Aviation School of Borj El Amri, 2001  
-**Languages:** English (fluent), French (fluent), Arabic (native)
+**Languages:** English (fluent), French (bilingual), Arabic (native)
 
 **This is the complete summary.** Details follow below. [Download the PDF](ResumeIlyes.pdf)
 
@@ -392,7 +392,7 @@ Small project, but it's the reason all the above stays organized enough to ship.
 ## Languages
 
 - **English:** Fluent
-- **French:** Fluent
+- **French:** Bilingual
 - **Arabic:** Native
 
 ![Scan for the latest version of this résumé](resume-assets/resume-qr.png){: .qr}
